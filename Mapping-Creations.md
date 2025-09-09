@@ -1,0 +1,1 @@
+`<iframe src="https://www.arcgis.com/apps/instant/basic/index.html?appid=c3d9e64896464b15bc78458255f12dfc" width="400" height="600" frameborder="0" style="border:0" allowfullscreen>iFrames are not supported on this page.</iframe>`
